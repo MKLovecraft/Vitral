@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="img/logo.png" alt="Vitral" width="420">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/logo-oscuro.png">
+  <img src="img/logo-claro.png" alt="Vitral" width="420">
+</picture>
 
 **Visor de imágenes, GIF y videos en paneles, para Windows**
 
@@ -70,4 +73,4 @@ Vitral opens your photos like any viewer and, when you want, splits the screen i
 
 ---
 
-© 2026 Gotten Kimihiro. Todos los derechos reservados · All rights reserved.
+© 2026 MKLovecraft. Todos los derechos reservados · All rights reserved.
