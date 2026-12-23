@@ -23,8 +23,9 @@ Vitral abre tus fotos como cualquier visor, con un solo panel, y cuando querés 
 
 ### Qué hace
 
+- **Liviano:** abre al instante, usa poca memoria y no deja nada funcionando al cerrarlo.
 - **Paneles a tu manera:** columnas, filas, grilla, uno grande en el centro o acomodados solos según la forma de las fotos.
-- **Fotos, GIF y videos:** JPG, PNG, GIF, WebP, AVIF, SVG, BMP, MP4, WebM, MKV y MOV, según los códecs de cada video.
+- **Fotos, GIF y videos:** JPG, PNG, GIF, WebP, AVIF, SVG, BMP, TIFF, MP4, WebM, MKV y MOV, según los códecs de cada video.
 - **Pasa toda la carpeta:** abrís una foto y con las flechas ves las demás, ordenadas por nombre, fecha, peso o al azar.
 - **Diapositivas:** cada panel con su tiempo, con fundido, deslizar, zoom o movimiento lento.
 - **Palabras sobre las fotos (opcional):** una distinta en cada foto, con animación. También reloj, fecha o cuenta regresiva.
@@ -73,7 +74,7 @@ Vitral avisa al abrirse cuando hay una versión nueva. También podés buscarla 
 
 ### Requisitos y privacidad
 
-Windows 10 u 11 de 64 bits, o una distribución de Linux de 64 bits (x86_64) de 2022 en adelante. Tus fotos no salen de tu compu: Vitral solo se conecta a GitHub para buscar actualizaciones, y eso se puede apagar en Ajustes.
+Windows 10 (versión 1809 en adelante) u 11, de 64 bits, o una distribución de Linux de 64 bits (x86_64) de 2022 en adelante. Tus fotos no salen de tu compu: Vitral solo se conecta a GitHub para buscar actualizaciones, y eso se puede apagar en Ajustes.
 
 ## English
 
@@ -83,8 +84,9 @@ Vitral opens your photos like any viewer, with a single panel, and when you want
 
 ### What it does
 
+- **Lightweight:** opens instantly, uses little memory and leaves nothing running when you close it.
 - **Panels your way:** columns, rows, grid, a big one in the center, or arranged automatically by the shape of the photos.
-- **Photos, GIFs and videos:** JPG, PNG, GIF, WebP, AVIF, SVG, BMP, MP4, WebM, MKV and MOV, depending on each video's codecs.
+- **Photos, GIFs and videos:** JPG, PNG, GIF, WebP, AVIF, SVG, BMP, TIFF, MP4, WebM, MKV and MOV, depending on each video's codecs.
 - **Browses the whole folder:** open a photo and use the arrow keys to see the rest, sorted by name, date, size or shuffled.
 - **Slideshows:** each panel has its own timing, with fade, slide, zoom or slow motion.
 - **Words on photos (optional):** a different one on each photo, animated. Also a clock, the date or a countdown.
@@ -133,7 +135,7 @@ Vitral tells you on start when there's a new version. You can also check in **Se
 
 ### Requirements and privacy
 
-64-bit Windows 10 or 11, or a 64-bit (x86_64) Linux distribution from 2022 or later. Your photos never leave your computer: Vitral only contacts GitHub to check for updates, and you can turn that off in Settings.
+64-bit Windows 10 (version 1809 or later) or 11, or a 64-bit (x86_64) Linux distribution from 2022 or later. Your photos never leave your computer: Vitral only contacts GitHub to check for updates, and you can turn that off in Settings.
 
 ---
 
